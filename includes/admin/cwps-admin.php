@@ -301,6 +301,7 @@ class CiviCRM_WP_Profile_Sync_Admin {
 		$capability = apply_filters( 'cwps/admin/page/settings/cap', 'manage_options' );
 
 		// Check user permissions.
+		// phpcs:ignore WordPress.WP.Capabilities.Undetermined
 		if ( ! current_user_can( $capability ) ) {
 			return;
 		}
@@ -817,6 +818,7 @@ class CiviCRM_WP_Profile_Sync_Admin {
 		$capability = apply_filters( 'cwps/admin/page/settings/cap', 'manage_options' );
 
 		// Check user permissions.
+		// phpcs:ignore WordPress.WP.Capabilities.Undetermined
 		if ( ! current_user_can( $capability ) ) {
 			return;
 		}
