@@ -597,8 +597,6 @@ class CiviCRM_WP_Profile_Sync_CiviCRM_Email {
 
 		// Get the WordPress User ID.
 		$user_id = $this->plugin->mapper->ufmatch->user_id_get_by_contact_id( $primary_email->contact_id );
-
-		// Kick out if we didn't get one.
 		if ( empty( $user_id ) ) {
 			return;
 		}
@@ -607,19 +605,19 @@ class CiviCRM_WP_Profile_Sync_CiviCRM_Email {
 		$args['user_id'] = $user_id;
 
 		// Get the WordPress user data.
-		$wp_userdata = get_userdata( $user_id );
+		$user = get_userdata( $user_id );
+		if ( false === $user ) {
+			return;
+		}
 
-		// Only update WordPress if the email differs from the CiviCRM Primary Email.
-		if (
-			! $wp_userdata ||
-			strcasecmp(
-				trim( $wp_userdata->user_email ),
-				trim( (string) $primary_email->email )
-			) !== 0
-		) {
-			// Update the WordPress User's Email.
+		/*
+		 * Only update WordPress if the email differs from the CiviCRM Primary Email.
+		 * Emails are not case-sensitive, so ignore case.
+		 */
+		if ( 0 !== strcasecmp( trim( $user->user_email ), trim( (string) $primary_email->email ) ) ) {
 			$this->plugin->wp->user->email_update( $args );
 		}
+
 		/**
 		 * Broadcast that a CiviCRM Contact's Email has been synced.
 		 *
