@@ -910,7 +910,6 @@ class CiviCRM_Profile_Sync_ACF_Field {
 			 *
 			 * @since 0.5.2
 			 *
-			 * @param array The empty default Setting Field choices array.
 			 * @param array $field The ACF Field data array.
 			 * @param array $setting The ACF Field setting array.
 			 * @param array $field_group The ACF Field Group data array.
@@ -955,6 +954,17 @@ class CiviCRM_Profile_Sync_ACF_Field {
 			'parent'        => $this->acf->field_group->placeholder_group_get(),
 			'choices'       => $choices,
 		];
+
+		/**
+		 * Filters the Setting Field before rendering.
+		 *
+		 * @since 0.7.6
+		 *
+		 * @param array $setting_field The Setting Field array.
+		 * @param array $field The ACF Field data array.
+		 * @param array $field_group The ACF Field Group data array.
+		 */
+		$setting_field = apply_filters( 'cwps/acf/field/generic_field_setting', $setting_field, $field, $field_group );
 
 		// Now add it.
 		acf_render_field_setting( $field, $setting_field );
