@@ -86,6 +86,11 @@ I'll say it again: test early, test often and - above all - test on a developmen
 
 == Changelog ==
 
+= 0.7.6 =
+
+* Introduce "[cwps_contact]" Shortcode
+* Prevent email update if it will stay unchanged
+
 = 0.7.5 =
 
 * Fix ACF mapping update WP-CLI command
