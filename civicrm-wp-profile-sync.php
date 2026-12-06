@@ -62,6 +62,18 @@ if ( ! defined( 'CIVICRM_WP_PROFILE_SYNC_BUDDYPRESS' ) ) {
 	define( 'CIVICRM_WP_PROFILE_SYNC_BUDDYPRESS', false );
 }
 
+/*
+ * Set production debug flag.
+ *
+ * Setting this to true will write to the log even when WP_DEBUG is off, for example in
+ * production environments. This setting is ignored when WP_DEBUG is on.
+ *
+ * Set this and WP_DEBUG to "true" for Wellow Brook development.
+ */
+if ( ! defined( 'CIVICRM_WP_PROFILE_SYNC_DEBUG' ) ) {
+	define( 'CIVICRM_WP_PROFILE_SYNC_DEBUG', false );
+}
+
 /**
  * CiviCRM Profile Sync Class.
  *
@@ -470,8 +482,9 @@ class CiviCRM_WP_Profile_Sync {
 	 */
 	public function log_error( $data = [] ) {
 
-		// Skip if not debugging.
-		if ( WP_DEBUG === false ) {
+		// Skip if not debugging in production, but allow if WP_DEBUG is on.
+		$wp_debugging = defined( 'WP_DEBUG' ) && WP_DEBUG;
+		if ( CIVICRM_WP_PROFILE_SYNC_DEBUG === false && ! $wp_debugging ) {
 			return;
 		}
 
