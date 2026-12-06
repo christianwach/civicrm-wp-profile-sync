@@ -43,14 +43,12 @@
 		<!-- Allow $parent params. -->
 		<exclude name="Universal.NamingConventions.NoReservedKeywordParameterNames.parentFound" />
 
-		<!-- Remove some checks to allow phpcbf to run in bulk mode. -->
+		<!-- Allow certain stylistic choices. -->
 		<exclude name="WordPress.Security.NonceVerification.Missing" />
 		<exclude name="WordPress.Security.NonceVerification.Recommended" />
 		<exclude name="Generic.CodeAnalysis.UnusedFunctionParameter.FoundAfterLastUsed" />
 		<exclude name="Generic.CodeAnalysis.UnusedFunctionParameter.Found" />
 		<exclude name="Universal.Operators.DisallowStandalonePostIncrementDecrement.PostIncrementFound" />
-
-		<!-- Allow certain stylistic choices. -->
 		<exclude name="PSR2.Classes.ClassDeclaration.CloseBraceAfterBody" />
 		<exclude name="PSR2.Methods.FunctionClosingBrace.SpacingBeforeClose" />
 		<exclude name="Universal.Files.SeparateFunctionsFromOO.Mixed" />
@@ -58,9 +56,19 @@
 
 	</rule>
 
+	<!-- WordPress text domain. -->
 	<rule ref="WordPress.WP.I18n">
 		<properties>
 			<property name="text_domain" value="civicrm-wp-profile-sync" />
+		</properties>
+	</rule>
+
+	<!-- Allow CiviCRM capabilities. -->
+	<rule ref="WordPress.WP.Capabilities">
+		<properties>
+			<property name="custom_capabilities" type="array">
+				<element value="access_civicrm" />
+			</property>
 		</properties>
 	</rule>
 
@@ -74,7 +82,7 @@
 	<rule ref="Generic.Metrics.NestingLevel">
 		<properties>
 			<!-- Warning level. -->
-            <property name="nestingLevel" value="7"/>
+			<property name="nestingLevel" value="7" />
 			<!-- Error level. -->
 			<property name="absoluteNestingLevel" value="8" />
 		</properties>
