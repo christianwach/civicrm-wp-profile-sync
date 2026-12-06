@@ -2,14 +2,14 @@
 # This file is distributed under the GPLv2 or later.
 msgid ""
 msgstr ""
-"Project-Id-Version: CiviCRM Profile Sync 0.7.5a\n"
+"Project-Id-Version: CiviCRM Profile Sync 0.7.6a\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/civicrm-wp-profile-sync\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-09-23T16:35:04+00:00\n"
+"POT-Creation-Date: 2026-12-06T16:18:17+00:00\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "X-Generator: WP-CLI 2.12.0\n"
 "X-Domain: civicrm-wp-profile-sync\n"
@@ -212,7 +212,7 @@ msgstr ""
 #: assets/templates/buddypress/metaboxes/metabox-bp-field-content.php:91
 #: includes/acf/acfe/form-actions/acfe-0.8.x/cwps-acf-acfe-form-action-contact.php:1472
 #: includes/acf/acfe/form-actions/acfe-0.9.x/cwps-acf-acfe-form-action-contact.php:1471
-#: includes/acf/fields/cwps-acf-field-civicrm-contact-existing-new.php:411
+#: includes/acf/fields/cwps-acf-field-civicrm-contact-existing-new.php:412
 msgid "Contact Type"
 msgstr ""
 
@@ -222,10 +222,10 @@ msgstr ""
 
 #: assets/templates/buddypress/metaboxes/metabox-bp-field-content.php:123
 #: includes/acf/acfe/classes/cwps-acf-acfe-form.php:698
-#: includes/acf/classes/cwps-acf-acf-field.php:944
+#: includes/acf/classes/cwps-acf-acf-field.php:943
 #: includes/acf/classes/cwps-acf-activity.php:1228
 #: includes/acf/classes/cwps-acf-case.php:1451
-#: includes/acf/classes/cwps-acf-contact.php:1545
+#: includes/acf/classes/cwps-acf-contact.php:1591
 #: includes/acf/classes/cwps-acf-custom-field.php:1204
 #: includes/acf/classes/cwps-acf-multiset.php:1064
 #: includes/acf/classes/cwps-acf-participant.php:1192
@@ -233,7 +233,7 @@ msgid "CiviCRM Field"
 msgstr ""
 
 #: assets/templates/buddypress/metaboxes/metabox-bp-field-content.php:126
-#: includes/buddypress/cwps-bp-xprofile.php:1588
+#: includes/buddypress/cwps-bp-xprofile.php:1600
 msgid "- Select Field -"
 msgstr ""
 
@@ -343,8 +343,8 @@ msgstr ""
 #: includes/acf/acfe/form-actions/acfe-0.8.x/cwps-acf-acfe-form-action-event.php:1943
 #: includes/acf/acfe/form-actions/acfe-0.9.x/cwps-acf-acfe-form-action-event.php:1866
 #: includes/acf/acfe/form-actions/acfe-0.9.x/cwps-acf-acfe-form-action-event.php:1893
-#: includes/admin/cwps-admin.php:513
-#: includes/admin/cwps-admin.php:827
+#: includes/admin/cwps-admin.php:514
+#: includes/admin/cwps-admin.php:829
 msgid "Settings"
 msgstr ""
 
@@ -583,10 +583,10 @@ msgid "ACF Extended Settings"
 msgstr ""
 
 #: includes/acf/acfe/classes/cwps-acf-acfe-form.php:701
-#: includes/acf/classes/cwps-acf-acf-field.php:947
+#: includes/acf/classes/cwps-acf-acf-field.php:946
 #: includes/acf/classes/cwps-acf-activity.php:1231
 #: includes/acf/classes/cwps-acf-case.php:1454
-#: includes/acf/classes/cwps-acf-contact.php:1548
+#: includes/acf/classes/cwps-acf-contact.php:1594
 #: includes/acf/classes/cwps-acf-custom-field.php:1207
 #: includes/acf/classes/cwps-acf-multiset.php:1067
 #: includes/acf/classes/cwps-acf-participant.php:1195
@@ -613,7 +613,6 @@ msgstr ""
 #: includes/acf/fields/cwps-acf-field-civicrm-activity-creator.php:157
 #: includes/acf/fields/cwps-acf-field-civicrm-activity-target.php:157
 #: includes/acf/fields/cwps-acf-field-civicrm-contact-existing-new.php:174
-#: includes/acf/fields/cwps-acf-field-civicrm-contact-ref.php:165
 #: includes/acf/fields/cwps-acf-field-civicrm-contact.php:167
 #: includes/acf/fields/cwps-acf-field-civicrm-event-group.php:174
 #: includes/acf/fields/cwps-acf-field-civicrm-event.php:155
@@ -1210,6 +1209,7 @@ msgstr ""
 #: includes/acf/acfe/form-actions/acfe-0.8.x/cwps-acf-acfe-form-action-contact.php:380
 #: includes/acf/acfe/form-actions/acfe-0.9.x/cwps-acf-acfe-form-action-contact.php:315
 #: includes/acf/fields/cwps-acf-field-civicrm-contact-existing-new.php:371
+#: includes/acf/shortcodes/cwps-shortcode-contact.php:244
 msgid "CiviCRM Contact"
 msgstr ""
 
@@ -1258,7 +1258,7 @@ msgstr ""
 #: includes/acf/acfe/form-actions/acfe-0.9.x/cwps-acf-acfe-form-action-contact.php:1569
 #: includes/acf/acfe/form-actions/acfe-0.9.x/cwps-acf-acfe-form-action-contact.php:2133
 #: includes/acf/acfe/form-actions/acfe-0.9.x/cwps-acf-acfe-form-action-contact.php:2233
-#: includes/buddypress/cwps-bp-xprofile.php:219
+#: includes/buddypress/cwps-bp-xprofile.php:341
 msgid "Website"
 msgstr ""
 
@@ -1272,7 +1272,7 @@ msgstr ""
 #: includes/acf/acfe/form-actions/acfe-0.9.x/cwps-acf-acfe-form-action-contact.php:2463
 #: includes/acf/acfe/form-actions/acfe-0.9.x/cwps-acf-acfe-form-action-event.php:1351
 #: includes/acf/acfe/form-actions/acfe-0.9.x/cwps-acf-acfe-form-action-event.php:1388
-#: includes/buddypress/cwps-bp-xprofile.php:217
+#: includes/buddypress/cwps-bp-xprofile.php:339
 msgid "Address"
 msgstr ""
 
@@ -1282,7 +1282,7 @@ msgstr ""
 #: includes/acf/acfe/form-actions/acfe-0.9.x/cwps-acf-acfe-form-action-contact.php:1571
 #: includes/acf/acfe/form-actions/acfe-0.9.x/cwps-acf-acfe-form-action-contact.php:2608
 #: includes/acf/acfe/form-actions/acfe-0.9.x/cwps-acf-acfe-form-action-contact.php:2731
-#: includes/buddypress/cwps-bp-xprofile.php:218
+#: includes/buddypress/cwps-bp-xprofile.php:340
 msgid "Phone"
 msgstr ""
 
@@ -1359,9 +1359,9 @@ msgstr ""
 #: includes/acf/acfe/form-actions/acfe-0.8.x/cwps-acf-acfe-form-action-contact.php:1806
 #: includes/acf/acfe/form-actions/acfe-0.9.x/cwps-acf-acfe-form-action-contact.php:1758
 #: includes/acf/acfe/form-actions/acfe-0.9.x/cwps-acf-acfe-form-action-contact.php:1805
-#: includes/acf/classes/cwps-acf-contact.php:1519
-#: includes/acf/classes/cwps-acf-contact.php:1713
-#: includes/acf/classes/cwps-acf-contact.php:1882
+#: includes/acf/classes/cwps-acf-contact.php:1565
+#: includes/acf/classes/cwps-acf-contact.php:1759
+#: includes/acf/classes/cwps-acf-contact.php:1928
 #: includes/acf/classes/cwps-acf-user.php:1958
 #: includes/buddypress/cwps-bp-civicrm-contact-field.php:260
 msgid "Contact Fields"
@@ -2149,7 +2149,7 @@ msgstr ""
 
 #: includes/acf/acfe/form-actions/acfe-0.8.x/cwps-acf-acfe-form-action-participant.php:1282
 #: includes/acf/acfe/form-actions/acfe-0.9.x/cwps-acf-acfe-form-action-participant.php:1296
-#: includes/acf/fields/cwps-acf-field-civicrm-event-group.php:409
+#: includes/acf/fields/cwps-acf-field-civicrm-event-group.php:410
 msgid "Event Type"
 msgstr ""
 
@@ -2279,24 +2279,24 @@ msgstr ""
 msgid "Must be a valid money format."
 msgstr ""
 
-#: includes/acf/classes/cwps-acf-acf-field.php:993
+#: includes/acf/classes/cwps-acf-acf-field.php:1003
 msgid "Placeholder Text"
 msgstr ""
 
-#: includes/acf/classes/cwps-acf-acf-field.php:994
+#: includes/acf/classes/cwps-acf-acf-field.php:1004
 msgid "Appears within the input"
 msgstr ""
 
-#: includes/acf/classes/cwps-acf-acf-field.php:997
+#: includes/acf/classes/cwps-acf-acf-field.php:1007
 msgctxt "verb"
 msgid "Select"
 msgstr ""
 
-#: includes/acf/classes/cwps-acf-acf-field.php:1022
+#: includes/acf/classes/cwps-acf-acf-field.php:1032
 msgid "Select Multiple"
 msgstr ""
 
-#: includes/acf/classes/cwps-acf-acf-field.php:1023
+#: includes/acf/classes/cwps-acf-acf-field.php:1033
 msgid "Allow content editors to select multiple values"
 msgstr ""
 
@@ -2306,7 +2306,7 @@ msgstr ""
 
 #: includes/acf/classes/cwps-acf-activity.php:969
 #: includes/acf/classes/cwps-acf-case.php:1192
-#: includes/acf/classes/cwps-acf-contact.php:1214
+#: includes/acf/classes/cwps-acf-contact.php:1260
 msgid "Name not set"
 msgstr ""
 
@@ -2521,13 +2521,13 @@ msgstr ""
 msgid "A numeric ID must be present to update a Tag."
 msgstr ""
 
-#: includes/acf/classes/cwps-acf-contact.php:1936
+#: includes/acf/classes/cwps-acf-contact.php:1982
 msgid "Contact Types"
 msgstr ""
 
-#: includes/acf/classes/cwps-acf-contact.php:2160
+#: includes/acf/classes/cwps-acf-contact.php:2206
 #: includes/acf/classes/cwps-acf-user.php:2328
-#: includes/buddypress/cwps-bp-xprofile.php:216
+#: includes/buddypress/cwps-bp-xprofile.php:338
 msgid "Contact"
 msgstr ""
 
@@ -2631,23 +2631,23 @@ msgstr ""
 msgid "Instant Messenger Fields"
 msgstr ""
 
-#: includes/acf/classes/cwps-acf-mapping.php:296
-#: includes/acf/classes/cwps-acf-mapping.php:550
-#: includes/acf/classes/cwps-acf-mapping.php:815
+#: includes/acf/classes/cwps-acf-mapping.php:308
+#: includes/acf/classes/cwps-acf-mapping.php:562
+#: includes/acf/classes/cwps-acf-mapping.php:827
 msgid "No Synced Post Type"
 msgstr ""
 
-#: includes/acf/classes/cwps-acf-mapping.php:341
-#: includes/acf/classes/cwps-acf-mapping.php:595
-#: includes/acf/classes/cwps-acf-mapping.php:860
+#: includes/acf/classes/cwps-acf-mapping.php:353
+#: includes/acf/classes/cwps-acf-mapping.php:607
+#: includes/acf/classes/cwps-acf-mapping.php:872
 msgid "Synced Post Type"
 msgstr ""
 
-#: includes/acf/classes/cwps-acf-mapping.php:1071
+#: includes/acf/classes/cwps-acf-mapping.php:1083
 msgid "Enable the \"Participant\" Custom Post Type"
 msgstr ""
 
-#: includes/acf/classes/cwps-acf-mapping.php:1077
+#: includes/acf/classes/cwps-acf-mapping.php:1089
 msgid "If you would like to use the \"Participant\" Custom Post Type provided by this plugin then check this box. This will also enable a Custom Taxonomy on the \"Participant\" Post Type which is kept in sync with the Participant Roles in CiviCRM."
 msgstr ""
 
@@ -2908,27 +2908,27 @@ msgstr ""
 msgid "Show All %s"
 msgstr ""
 
-#: includes/acf/classes/cwps-acf-participant-cpt.php:1878
+#: includes/acf/classes/cwps-acf-participant-cpt.php:1872
 msgid "Participant Data"
 msgstr ""
 
-#: includes/acf/classes/cwps-acf-participant-cpt.php:1913
+#: includes/acf/classes/cwps-acf-participant-cpt.php:1907
 msgid "Registration Date"
 msgstr ""
 
-#: includes/acf/classes/cwps-acf-participant-cpt.php:1916
+#: includes/acf/classes/cwps-acf-participant-cpt.php:1910
 msgid "Use the Date Picker to choose the Date and Time of the Registration."
 msgstr ""
 
-#: includes/acf/classes/cwps-acf-participant-cpt.php:1941
+#: includes/acf/classes/cwps-acf-participant-cpt.php:1935
 msgid "Status"
 msgstr ""
 
-#: includes/acf/classes/cwps-acf-participant-cpt.php:1972
+#: includes/acf/classes/cwps-acf-participant-cpt.php:1966
 msgid "Source"
 msgstr ""
 
-#: includes/acf/classes/cwps-acf-participant-cpt.php:1975
+#: includes/acf/classes/cwps-acf-participant-cpt.php:1969
 msgid "The source of this event registration."
 msgstr ""
 
@@ -3105,7 +3105,6 @@ msgstr ""
 #: includes/acf/fields/cwps-acf-field-civicrm-address.php:159
 #: includes/acf/fields/cwps-acf-field-civicrm-contact-existing-new.php:166
 #: includes/acf/fields/cwps-acf-field-civicrm-contact-id.php:149
-#: includes/acf/fields/cwps-acf-field-civicrm-contact-ref.php:157
 #: includes/acf/fields/cwps-acf-field-civicrm-event-group.php:166
 #: includes/acf/fields/cwps-acf-field-civicrm-event.php:147
 #: includes/acf/fields/cwps-acf-field-civicrm-im.php:159
@@ -3122,7 +3121,6 @@ msgstr ""
 #: includes/acf/fields/cwps-acf-field-civicrm-address.php:161
 #: includes/acf/fields/cwps-acf-field-civicrm-contact-existing-new.php:168
 #: includes/acf/fields/cwps-acf-field-civicrm-contact-id.php:151
-#: includes/acf/fields/cwps-acf-field-civicrm-contact-ref.php:159
 #: includes/acf/fields/cwps-acf-field-civicrm-contact.php:161
 #: includes/acf/fields/cwps-acf-field-civicrm-event-group.php:168
 #: includes/acf/fields/cwps-acf-field-civicrm-event.php:149
@@ -3299,94 +3297,90 @@ msgstr ""
 msgid "CiviCRM Contact: Existing/New"
 msgstr ""
 
-#: includes/acf/fields/cwps-acf-field-civicrm-contact-existing-new.php:401
+#: includes/acf/fields/cwps-acf-field-civicrm-contact-existing-new.php:402
 msgid "Existing Contact"
 msgstr ""
 
-#: includes/acf/fields/cwps-acf-field-civicrm-contact-existing-new.php:404
+#: includes/acf/fields/cwps-acf-field-civicrm-contact-existing-new.php:405
 msgid "Select an existing Contact in CiviCRM."
 msgstr ""
 
-#: includes/acf/fields/cwps-acf-field-civicrm-contact-existing-new.php:417
+#: includes/acf/fields/cwps-acf-field-civicrm-contact-existing-new.php:418
 msgid "Individual"
 msgstr ""
 
-#: includes/acf/fields/cwps-acf-field-civicrm-contact-existing-new.php:418
+#: includes/acf/fields/cwps-acf-field-civicrm-contact-existing-new.php:419
 msgid "Household"
 msgstr ""
 
-#: includes/acf/fields/cwps-acf-field-civicrm-contact-existing-new.php:419
+#: includes/acf/fields/cwps-acf-field-civicrm-contact-existing-new.php:420
 msgid "Organization"
 msgstr ""
 
-#: includes/acf/fields/cwps-acf-field-civicrm-contact-existing-new.php:431
+#: includes/acf/fields/cwps-acf-field-civicrm-contact-existing-new.php:432
 msgid "First Name"
 msgstr ""
 
-#: includes/acf/fields/cwps-acf-field-civicrm-contact-existing-new.php:460
+#: includes/acf/fields/cwps-acf-field-civicrm-contact-existing-new.php:461
 msgid "Last Name"
 msgstr ""
 
-#: includes/acf/fields/cwps-acf-field-civicrm-contact-existing-new.php:489
+#: includes/acf/fields/cwps-acf-field-civicrm-contact-existing-new.php:490
 msgid "Household Name"
 msgstr ""
 
-#: includes/acf/fields/cwps-acf-field-civicrm-contact-existing-new.php:513
+#: includes/acf/fields/cwps-acf-field-civicrm-contact-existing-new.php:514
 msgid "Organization Name"
 msgstr ""
 
-#: includes/acf/fields/cwps-acf-field-civicrm-contact-existing-new.php:537
+#: includes/acf/fields/cwps-acf-field-civicrm-contact-existing-new.php:538
 msgid "Email Address"
 msgstr ""
 
-#: includes/acf/fields/cwps-acf-field-civicrm-contact-existing-new.php:551
+#: includes/acf/fields/cwps-acf-field-civicrm-contact-existing-new.php:552
 msgid "New Contact"
 msgstr ""
 
-#: includes/acf/fields/cwps-acf-field-civicrm-contact-existing-new.php:554
+#: includes/acf/fields/cwps-acf-field-civicrm-contact-existing-new.php:555
 msgid "Create a new Contact in CiviCRM."
 msgstr ""
 
-#: includes/acf/fields/cwps-acf-field-civicrm-contact-existing-new.php:726
+#: includes/acf/fields/cwps-acf-field-civicrm-contact-existing-new.php:727
 msgid "Please select a Contact Type for the New Contact"
 msgstr ""
 
-#: includes/acf/fields/cwps-acf-field-civicrm-contact-existing-new.php:733
+#: includes/acf/fields/cwps-acf-field-civicrm-contact-existing-new.php:734
 msgid "Please enter an Email Address for the New Contact"
 msgstr ""
 
-#: includes/acf/fields/cwps-acf-field-civicrm-contact-existing-new.php:750
+#: includes/acf/fields/cwps-acf-field-civicrm-contact-existing-new.php:751
 msgid "Please enter a name for the New Household."
 msgstr ""
 
-#: includes/acf/fields/cwps-acf-field-civicrm-contact-existing-new.php:759
+#: includes/acf/fields/cwps-acf-field-civicrm-contact-existing-new.php:760
 msgid "Please enter a name for the New Organization."
 msgstr ""
 
-#: includes/acf/fields/cwps-acf-field-civicrm-contact-existing-new.php:770
+#: includes/acf/fields/cwps-acf-field-civicrm-contact-existing-new.php:771
 msgid "Please enter a First Name and a Last Name for the New Contact."
 msgstr ""
 
-#: includes/acf/fields/cwps-acf-field-civicrm-contact-existing-new.php:774
+#: includes/acf/fields/cwps-acf-field-civicrm-contact-existing-new.php:775
 msgid "Please enter a First Name for the New Contact."
 msgstr ""
 
-#: includes/acf/fields/cwps-acf-field-civicrm-contact-existing-new.php:778
+#: includes/acf/fields/cwps-acf-field-civicrm-contact-existing-new.php:779
 msgid "Please enter a Last Name for the New Contact."
 msgstr ""
 
 #. translators: 1: The Link to the Contact, 2: The Email Address of the Contact
-#: includes/acf/fields/cwps-acf-field-civicrm-contact-existing-new.php:795
+#: includes/acf/fields/cwps-acf-field-civicrm-contact-existing-new.php:796
 #, php-format
 msgid "It looks like this Contact already exists: %1$s %2$s"
 msgstr ""
 
 #: includes/acf/fields/cwps-acf-field-civicrm-contact-id.php:145
 msgid "CiviCRM Contact: Contact ID (Read Only)"
-msgstr ""
-
-#: includes/acf/fields/cwps-acf-field-civicrm-contact-ref.php:153
-msgid "CiviCRM Participant: Contact Ref"
 msgstr ""
 
 #: includes/acf/fields/cwps-acf-field-civicrm-contact.php:155
@@ -3402,15 +3396,15 @@ msgstr ""
 msgid "CiviCRM Participant: Event with Type"
 msgstr ""
 
-#: includes/acf/fields/cwps-acf-field-civicrm-event-group.php:399
+#: includes/acf/fields/cwps-acf-field-civicrm-event-group.php:400
 msgid "Event ID"
 msgstr ""
 
-#: includes/acf/fields/cwps-acf-field-civicrm-event-group.php:402
+#: includes/acf/fields/cwps-acf-field-civicrm-event-group.php:403
 msgid "Select an Event in CiviCRM."
 msgstr ""
 
-#: includes/acf/fields/cwps-acf-field-civicrm-event-group.php:526
+#: includes/acf/fields/cwps-acf-field-civicrm-event-group.php:527
 msgid "Please select an Event"
 msgstr ""
 
@@ -3512,7 +3506,7 @@ msgstr ""
 
 #. translators: 1: The Phone location, 2: The Phone type, 3: The Phone number
 #: includes/acf/functions/cwps-acf-functions-cai.php:124
-#: includes/acf/functions/cwps-acf-functions.php:122
+#: includes/acf/functions/cwps-acf-functions.php:125
 #, php-format
 msgid "%1$s %2$s: %3$s"
 msgstr ""
@@ -3521,16 +3515,16 @@ msgstr ""
 #: includes/acf/functions/cwps-acf-functions-cai.php:134
 #: includes/acf/functions/cwps-acf-functions-cai.php:220
 #: includes/acf/functions/cwps-acf-functions-cai.php:392
-#: includes/acf/functions/cwps-acf-functions.php:132
-#: includes/acf/functions/cwps-acf-functions.php:218
-#: includes/acf/functions/cwps-acf-functions.php:390
+#: includes/acf/functions/cwps-acf-functions.php:135
+#: includes/acf/functions/cwps-acf-functions.php:221
+#: includes/acf/functions/cwps-acf-functions.php:393
 #, php-format
 msgid "%1$s Ext. %2$s"
 msgstr ""
 
 #. translators: 1: The IM Provider, 2: The IM location, 3: The IM name
 #: includes/acf/functions/cwps-acf-functions-cai.php:565
-#: includes/acf/functions/cwps-acf-functions.php:564
+#: includes/acf/functions/cwps-acf-functions.php:570
 #, php-format
 msgid "%1$s (%2$s): %3$s"
 msgstr ""
@@ -3541,16 +3535,16 @@ msgstr ""
 #: includes/acf/functions/cwps-acf-functions-cai.php:815
 #: includes/acf/functions/cwps-acf-functions-cai.php:1427
 #: includes/acf/functions/cwps-acf-functions-cai.php:1633
-#: includes/acf/functions/cwps-acf-functions.php:814
-#: includes/acf/functions/cwps-acf-functions.php:1426
-#: includes/acf/functions/cwps-acf-functions.php:1632
+#: includes/acf/functions/cwps-acf-functions.php:820
+#: includes/acf/functions/cwps-acf-functions.php:1438
+#: includes/acf/functions/cwps-acf-functions.php:1647
 #, php-format
 msgid "%1$s: %2$s"
 msgstr ""
 
 #. translators: %s: The Address location
 #: includes/acf/functions/cwps-acf-functions-cai.php:980
-#: includes/acf/functions/cwps-acf-functions.php:979
+#: includes/acf/functions/cwps-acf-functions.php:988
 #, php-format
 msgid "%s Address"
 msgstr ""
@@ -3561,6 +3555,7 @@ msgstr ""
 
 #: includes/acf/shortcodes/cwps-shortcode-address.php:170
 #: includes/acf/shortcodes/cwps-shortcode-city.php:171
+#: includes/acf/shortcodes/cwps-shortcode-contact.php:160
 #: includes/acf/shortcodes/cwps-shortcode-im.php:172
 #: includes/acf/shortcodes/cwps-shortcode-phone.php:172
 #: includes/acf/shortcodes/cwps-shortcode-state.php:171
@@ -3569,6 +3564,7 @@ msgstr ""
 
 #: includes/acf/shortcodes/cwps-shortcode-address.php:202
 #: includes/acf/shortcodes/cwps-shortcode-city.php:203
+#: includes/acf/shortcodes/cwps-shortcode-contact.php:192
 #: includes/acf/shortcodes/cwps-shortcode-im.php:204
 #: includes/acf/shortcodes/cwps-shortcode-phone.php:204
 #: includes/acf/shortcodes/cwps-shortcode-state.php:203
@@ -3577,6 +3573,7 @@ msgstr ""
 
 #: includes/acf/shortcodes/cwps-shortcode-address.php:205
 #: includes/acf/shortcodes/cwps-shortcode-city.php:206
+#: includes/acf/shortcodes/cwps-shortcode-contact.php:195
 #: includes/acf/shortcodes/cwps-shortcode-im.php:207
 #: includes/acf/shortcodes/cwps-shortcode-phone.php:207
 #: includes/acf/shortcodes/cwps-shortcode-state.php:206
@@ -3593,6 +3590,7 @@ msgstr ""
 
 #: includes/acf/shortcodes/cwps-shortcode-address.php:222
 #: includes/acf/shortcodes/cwps-shortcode-city.php:235
+#: includes/acf/shortcodes/cwps-shortcode-contact.php:233
 #: includes/acf/shortcodes/cwps-shortcode-im.php:245
 #: includes/acf/shortcodes/cwps-shortcode-phone.php:245
 #: includes/acf/shortcodes/cwps-shortcode-state.php:235
@@ -3601,6 +3599,7 @@ msgstr ""
 
 #: includes/acf/shortcodes/cwps-shortcode-address.php:226
 #: includes/acf/shortcodes/cwps-shortcode-city.php:239
+#: includes/acf/shortcodes/cwps-shortcode-contact.php:237
 #: includes/acf/shortcodes/cwps-shortcode-im.php:249
 #: includes/acf/shortcodes/cwps-shortcode-phone.php:249
 #: includes/acf/shortcodes/cwps-shortcode-state.php:239
@@ -3620,6 +3619,7 @@ msgid "Visit the website to see the City."
 msgstr ""
 
 #: includes/acf/shortcodes/cwps-shortcode-city.php:220
+#: includes/acf/shortcodes/cwps-shortcode-contact.php:218
 #: includes/acf/shortcodes/cwps-shortcode-im.php:230
 #: includes/acf/shortcodes/cwps-shortcode-phone.php:230
 #: includes/acf/shortcodes/cwps-shortcode-state.php:220
@@ -3627,6 +3627,7 @@ msgid "Style"
 msgstr ""
 
 #: includes/acf/shortcodes/cwps-shortcode-city.php:224
+#: includes/acf/shortcodes/cwps-shortcode-contact.php:222
 #: includes/acf/shortcodes/cwps-shortcode-im.php:234
 #: includes/acf/shortcodes/cwps-shortcode-phone.php:234
 #: includes/acf/shortcodes/cwps-shortcode-state.php:224
@@ -3634,6 +3635,7 @@ msgid "List"
 msgstr ""
 
 #: includes/acf/shortcodes/cwps-shortcode-city.php:225
+#: includes/acf/shortcodes/cwps-shortcode-contact.php:223
 #: includes/acf/shortcodes/cwps-shortcode-im.php:235
 #: includes/acf/shortcodes/cwps-shortcode-phone.php:235
 #: includes/acf/shortcodes/cwps-shortcode-state.php:225
@@ -3641,6 +3643,7 @@ msgid "Comma-separated"
 msgstr ""
 
 #: includes/acf/shortcodes/cwps-shortcode-city.php:227
+#: includes/acf/shortcodes/cwps-shortcode-contact.php:225
 #: includes/acf/shortcodes/cwps-shortcode-im.php:237
 #: includes/acf/shortcodes/cwps-shortcode-phone.php:237
 #: includes/acf/shortcodes/cwps-shortcode-state.php:227
@@ -3649,6 +3652,26 @@ msgstr ""
 
 #: includes/acf/shortcodes/cwps-shortcode-city.php:246
 msgid "CiviCRM City"
+msgstr ""
+
+#: includes/acf/shortcodes/cwps-shortcode-contact.php:143
+msgid "Visit the website to see the Contact record."
+msgstr ""
+
+#: includes/acf/shortcodes/cwps-shortcode-contact.php:200
+msgid "Display Fields"
+msgstr ""
+
+#: includes/acf/shortcodes/cwps-shortcode-contact.php:205
+msgid "Please select the Contact Fields to display."
+msgstr ""
+
+#: includes/acf/shortcodes/cwps-shortcode-contact.php:210
+msgid "Separator"
+msgstr ""
+
+#: includes/acf/shortcodes/cwps-shortcode-contact.php:213
+msgid "Please enter a separator."
 msgstr ""
 
 #: includes/acf/shortcodes/cwps-shortcode-im.php:155
@@ -3696,30 +3719,30 @@ msgid "CiviCRM State"
 msgstr ""
 
 #: includes/admin/cwps-admin-multisite.php:212
-#: includes/admin/cwps-admin.php:479
-#: includes/admin/cwps-admin.php:512
+#: includes/admin/cwps-admin.php:480
+#: includes/admin/cwps-admin.php:513
 msgid "CiviCRM Profile Sync: Settings"
 msgstr ""
 
-#: includes/admin/cwps-admin.php:351
+#: includes/admin/cwps-admin.php:352
 msgid "CiviCRM Profile Sync needs to know which Website Type to sync."
 msgstr ""
 
-#: includes/admin/cwps-admin.php:360
+#: includes/admin/cwps-admin.php:361
 msgid "CiviCRM Profile Sync needs to know how to sync the Primary Email."
 msgstr ""
 
 #. translators: 1: The Opening anchor tag, 2: The Closing anchor tag
-#: includes/admin/cwps-admin.php:399
+#: includes/admin/cwps-admin.php:400
 #, php-format
 msgid "CiviCRM Profile Sync needs your attention. Please visit the %1$sSettings Page%2$s for details."
 msgstr ""
 
-#: includes/admin/cwps-admin.php:480
+#: includes/admin/cwps-admin.php:481
 msgid "Profile Sync"
 msgstr ""
 
-#: includes/admin/cwps-admin.php:837
+#: includes/admin/cwps-admin.php:839
 msgid "User Profile Settings"
 msgstr ""
 
