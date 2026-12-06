@@ -1067,7 +1067,7 @@ class CiviCRM_Profile_Sync_ACF_CiviCRM_Participant {
 		}
 
 		// Return early if we already have a Contact ID.
-		if ( is_integer( $contact_data ) ) {
+		if ( is_int( $contact_data ) ) {
 			return $contact_data;
 		}
 

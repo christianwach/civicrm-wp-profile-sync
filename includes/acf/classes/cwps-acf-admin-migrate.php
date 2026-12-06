@@ -494,7 +494,7 @@ class CiviCRM_Profile_Sync_ACF_Admin_Migrate {
 	 * @param mixed $unused Unused param.
 	 * @param array $metabox Array containing id, title, callback, and args elements.
 	 */
-	public function meta_box_submit_render( $unused = null, $metabox ) {
+	public function meta_box_submit_render( $unused = null, $metabox = [] ) {
 
 		// Include template file.
 		include CIVICRM_WP_PROFILE_SYNC_PATH . 'assets/templates/wordpress/metaboxes/metabox-acf-migrate-submit.php';
@@ -509,7 +509,7 @@ class CiviCRM_Profile_Sync_ACF_Admin_Migrate {
 	 * @param mixed $unused Unused param.
 	 * @param array $metabox Array containing id, title, callback, and args elements.
 	 */
-	public function meta_box_migrate_render( $unused = null, $metabox ) {
+	public function meta_box_migrate_render( $unused = null, $metabox = [] ) {
 
 		// Include template file.
 		include CIVICRM_WP_PROFILE_SYNC_PATH . 'assets/templates/wordpress/metaboxes/metabox-acf-migrate-info.php';

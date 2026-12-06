@@ -1661,7 +1661,7 @@ class CiviCRM_Profile_Sync_ACF_CiviCRM_Relationship extends CiviCRM_Profile_Sync
 		}
 
 		// Add Relationship Type ID if present.
-		if ( ! empty( $type_id ) && is_integer( $type_id ) ) {
+		if ( ! empty( $type_id ) && is_int( $type_id ) ) {
 			$params['relationship_type_id'] = $type_id;
 		}
 
@@ -1722,7 +1722,7 @@ class CiviCRM_Profile_Sync_ACF_CiviCRM_Relationship extends CiviCRM_Profile_Sync
 		];
 
 		// Add Relationship Type ID if present.
-		if ( ! empty( $type_id ) && is_integer( $type_id ) ) {
+		if ( ! empty( $type_id ) && is_int( $type_id ) ) {
 			$params['relationship_type_id'] = $type_id;
 		}
 
